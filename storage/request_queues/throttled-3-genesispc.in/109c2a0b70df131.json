@@ -1,0 +1,21 @@
+{
+  "id": "EJwqC3DfExhsHXx",
+  "url": "https://genesispc.in/products.json?limit=250",
+  "loadedUrl": "https://genesispc.in/products.json?limit=250",
+  "uniqueKey": "https://genesispc.in/products.json?limit=250",
+  "method": "GET",
+  "noRetry": false,
+  "retryCount": 1,
+  "errorMessages": [
+    "Error: Detected a session error, retiring session... \nRequest blocked - received 403 status code.\n    at PlaywrightCrawler.throwOnBlockedRequest (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@crawlee/basic/internals/basic-crawler.js:1477:19)\n    at #processResponse (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@crawlee/browser/internals/browser-crawler.js:450:22)\n    at #finalizeNavigation (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@crawlee/browser/internals/browser-crawler.js:307:36)\n    at file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@crawlee/browser/internals/browser-crawler.js:104:96\n    at ContextPipelineImpl.call (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@crawlee/basic/internals/crawlers/context-pipeline.js:70:48)\n    at async file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@crawlee/basic/internals/basic-crawler.js:1406:13\n    at async wrap (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@apify/timeout/index.js:78:27)"
+  ],
+  "headers": {},
+  "userData": {
+    "__crawlee": {
+      "enqueueStrategy": "all",
+      "state": 3
+    }
+  },
+  "handledAt": "2026-12-24T19:07:15.411091+00:00",
+  "orderNo": null
+}

@@ -1,0 +1,62 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_ND7do7YMWF",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "safari",
+        "platform": "ios",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:05.254Z",
+      "createdAt": "2026-12-24T19:08:05.254Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_XZFdNrnKpB",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:06.067Z",
+      "createdAt": "2026-12-24T19:08:06.067Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "qFeXERWfb7nXgp0",
+  "url": "https://kyorengg.com/wp-json/wc/store/v1/products?per_page=100&page=1",
+  "loadedUrl": "https://kyorengg.com/wp-json/wc/store/v1/products?per_page=100&page=1",
+  "uniqueKey": "https://kyorengg.com/wp-json/wc/store/v1/products?page=1&per_page=100",
+  "method": "GET",
+  "noRetry": false,
+  "retryCount": 1,
+  "errorMessages": [
+    "Error: Kyoren listing endpoint did not render JSON.\n    at PlaywrightCrawler.requestHandler (file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21)\n    at async wrap (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@apify/timeout/index.js:78:27)",
+    "Error: Kyoren listing endpoint did not render JSON.\n    at PlaywrightCrawler.requestHandler (file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21)\n    at async wrap (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@apify/timeout/index.js:78:27)"
+  ],
+  "headers": {},
+  "userData": {
+    "__crawlee": {
+      "enqueueStrategy": "all",
+      "state": 5
+    }
+  },
+  "handledAt": "2026-12-24T19:07:33.630105+00:00",
+  "orderNo": null
+}

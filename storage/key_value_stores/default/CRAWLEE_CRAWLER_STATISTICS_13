@@ -1,0 +1,50 @@
+{
+  "requestsSucceeded": 0,
+  "requestsFailed": 1,
+  "requestsRetries": 1,
+  "requestsFailedPerMinute": 10,
+  "requestsSucceededPerMinute": 0,
+  "requestMinDurationMillis": null,
+  "requestMaxDurationMillis": 0,
+  "requestTotalFailedDurationMillis": 1003,
+  "requestTotalSucceededDurationMillis": 0,
+  "crawlerStartedAt": "2026-12-24T19:08:17.026Z",
+  "crawlerFinishedAt": "2026-12-24T19:08:20.471Z",
+  "statsPersistedAt": "2026-12-24T19:08:20.472Z",
+  "crawlerRuntimeMillis": 5458,
+  "crawlerLastStartTimestamp": 1798139295014,
+  "requestRetryHistogram": [
+    0,
+    1
+  ],
+  "statsId": "13",
+  "requestAvgFailedDurationMillis": 1003,
+  "requestAvgSucceededDurationMillis": null,
+  "requestTotalDurationMillis": 1003,
+  "requestsTotal": 1,
+  "requestsWithStatusCode": {
+    "200": 2
+  },
+  "errors": {
+    "file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21": {
+      "missing error code": {
+        "Error": {
+          "Waimers listing endpoint did not render JSON.": {
+            "count": 1
+          }
+        }
+      }
+    }
+  },
+  "retryErrors": {
+    "file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21": {
+      "missing error code": {
+        "Error": {
+          "Waimers listing endpoint did not render JSON.": {
+            "count": 1
+          }
+        }
+      }
+    }
+  }
+}

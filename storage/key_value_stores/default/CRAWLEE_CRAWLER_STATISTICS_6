@@ -1,0 +1,50 @@
+{
+  "requestsSucceeded": 0,
+  "requestsFailed": 1,
+  "requestsRetries": 1,
+  "requestsFailedPerMinute": 17,
+  "requestsSucceededPerMinute": 0,
+  "requestMinDurationMillis": null,
+  "requestMaxDurationMillis": 0,
+  "requestTotalFailedDurationMillis": 408,
+  "requestTotalSucceededDurationMillis": 0,
+  "crawlerStartedAt": "2026-12-24T19:07:31.347Z",
+  "crawlerFinishedAt": "2026-12-24T19:07:33.696Z",
+  "statsPersistedAt": "2026-12-24T19:07:33.696Z",
+  "crawlerRuntimeMillis": 3529,
+  "crawlerLastStartTimestamp": 1798139250167,
+  "requestRetryHistogram": [
+    0,
+    1
+  ],
+  "statsId": "6",
+  "requestAvgFailedDurationMillis": 408,
+  "requestAvgSucceededDurationMillis": null,
+  "requestTotalDurationMillis": 408,
+  "requestsTotal": 1,
+  "requestsWithStatusCode": {
+    "404": 2
+  },
+  "errors": {
+    "file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21": {
+      "missing error code": {
+        "Error": {
+          "Kyoren listing endpoint did not render JSON.": {
+            "count": 1
+          }
+        }
+      }
+    }
+  },
+  "retryErrors": {
+    "file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21": {
+      "missing error code": {
+        "Error": {
+          "Kyoren listing endpoint did not render JSON.": {
+            "count": 1
+          }
+        }
+      }
+    }
+  }
+}

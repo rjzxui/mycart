@@ -1,0 +1,171 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_lyTmtU60E2",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc_nNAAEA-ci4rfHtWeG5EQMMtTJsWglu7rMCWrv-5P-8l3YHC5hF8eKxO6_iMNrqtMBKi1pWF3xhgfK23AG0044:",
+            "maxAge": 31536000,
+            "domain": "ryugear.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:59.878Z",
+            "lastAccessed": "2026-12-24T19:07:59.878Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc_neAAEARG66DaS05BbILtK5Qt5Qki6xj0HTyBREBK7kIKUQC6znHSNJr_QNHWGP3vE-3jHa8_4S2yBa3XY5lzE:",
+            "maxAge": 31536000,
+            "domain": "ryugear.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:59.878Z",
+            "lastAccessed": "2026-12-24T19:07:59.878Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc_neAAEAugaYuH9arSfaHtwx9ZPaysmjGSuGsnkXC4KwVagygQObsNyRan5196dUvT3sOm75Xiebt1SvTwkguE4:",
+            "maxAge": 31536000,
+            "domain": "ryugear.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:59.878Z",
+            "lastAccessed": "2026-12-24T19:07:59.878Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:07:59.000Z",
+            "domain": "ryugear.in",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:59.878Z",
+            "lastAccessed": "2026-12-24T19:07:59.878Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_hIBm3VZDRPiuQyEo0iowGQ%230f9c696a-40b7-412e-acc2-40398dda20cb-1798139279",
+            "expires": "2027-12-25T01:07:59.000Z",
+            "domain": "ryugear.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:59.878Z",
+            "lastAccessed": "2026-12-24T19:07:59.878Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "android",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:59.687Z",
+      "createdAt": "2026-12-24T19:07:59.687Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_xNEJTCgC7u",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc_6LAAEAL2hGe5TyylTfrdow3-9fF5cWhniXS53F2utX8PtrdvJUxheUboOf69cDXpxfNqufm8-GojnPa6r_wyE:",
+            "expires": "2027-12-24T19:08:01.499Z",
+            "domain": "ryugear.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:01.695Z",
+            "lastAccessed": "2026-12-24T19:08:01.916Z"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpdAA2AAEA-lOI5nApXzATBepIax0_s5Le0BixyCIBCaNqPGDNMHc10y8IiEA11ItE-1U-ZSgLgLCsZ35aTVMKONM:",
+            "expires": "2027-12-24T19:08:01.500Z",
+            "domain": "ryugear.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:01.695Z",
+            "lastAccessed": "2026-12-24T19:08:01.916Z"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpdAA2AAEANiQEhN0m8homl2hdDBXBeHSBnjAPJ3EeBbM-zizVLoqaf33HzJb9iPjyzYR-KaLD3ICcC8B4I55Cpkw:",
+            "expires": "2027-12-24T19:08:01.500Z",
+            "domain": "ryugear.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:01.695Z",
+            "lastAccessed": "2026-12-24T19:08:01.916Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "android",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:00.593Z",
+      "createdAt": "2026-12-24T19:08:00.593Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}

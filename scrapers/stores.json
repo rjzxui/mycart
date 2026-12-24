@@ -1,0 +1,19 @@
+[
+  {"name":"AltF4Gear","hostname":"altf4gear.com","platform":"shopify","category":"peripherals"},
+  {"name":"ClawGears","hostname":"clawgears.in","platform":"shopify","category":"peripherals"},
+  {"name":"CtrlShiftStore","hostname":"ctrlshiftstore.com","platform":"shopify","category":"peripherals"},
+  {"name":"Curiosity Caps","hostname":"curiositycaps.in","platform":"shopify","category":"keyboards"},
+  {"name":"GenesisPC","hostname":"genesispc.in","platform":"shopify","category":"peripherals"},
+  {"name":"Headphone Zone","hostname":"headphonezone.in","platform":"shopify","category":"audio"},
+  {"name":"Keyora","hostname":"keyora.store","platform":"shopify","category":"keyboards"},
+  {"name":"Kyoren","hostname":"kyorengg.com","platform":"woocommerce","category":"peripherals"},
+  {"name":"Loadout","hostname":"loadout.co.in","platform":"shopify","category":"peripherals"},
+  {"name":"NeoMacro","hostname":"neomacro.in","platform":"shopify","category":"keyboards"},
+  {"name":"NMPC","hostname":"nmpc.in","platform":"shopify","category":"peripherals"},
+  {"name":"RyuGear","hostname":"ryugear.in","platform":"shopify","category":"peripherals"},
+  {"name":"StacksKB","hostname":"stackskb.com","platform":"woocommerce","category":"keyboards"},
+  {"name":"The Audio Store","hostname":"theaudiostore.in","platform":"shopify","category":"audio"},
+  {"name":"Waimers","hostname":"waimers.com","platform":"shopify","category":"peripherals"},
+  {"name":"XTRO","hostname":"xtro.gg","platform":"shopify","category":"peripherals"}
+]
+

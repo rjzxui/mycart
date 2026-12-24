@@ -1,0 +1,114 @@
+{
+  "usableSessionsCount": 3,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_cf6lZ9Gjig",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "windows",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:15.134Z",
+      "createdAt": "2026-12-24T19:08:15.134Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_HVZsQf9CND",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "wc_vid",
+            "value": "8d4b4a50-9b7b-479b-8129-b0773747ca23",
+            "expires": "2027-12-24T19:08:18.448Z",
+            "domain": "www.waimers.in",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:19.308Z",
+            "lastAccessed": "2026-12-24T19:08:19.419Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:17.033Z",
+      "createdAt": "2026-12-24T19:08:17.033Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 1,
+      "retired": false
+    },
+    {
+      "id": "session_VVTulLgwpK",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "wc_vid",
+            "value": "8d4b4a50-9b7b-479b-8129-b0773747ca23",
+            "expires": "2027-12-24T19:08:18.448Z",
+            "domain": "www.waimers.in",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:20.325Z",
+            "lastAccessed": "2026-12-24T19:08:20.446Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:19.451Z",
+      "createdAt": "2026-12-24T19:08:19.451Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 1,
+      "retired": false
+    }
+  ]
+}

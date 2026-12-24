@@ -1,0 +1,187 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_oMukOfXggB",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc1rhAAEAGQ8KkT26-I9_QRgL62yflvmIlxsAnMShNFCEWn0lrsdAZaF6OdkzjXzq04IeeXRdva9ITA1IeggrSrQ:",
+            "maxAge": 31536000,
+            "domain": "headphonezone.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:19.181Z",
+            "lastAccessed": "2026-12-24T19:07:19.181Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc1t9AAEAJsHET_Ib6_5JtSXofE2hacQByFpzTwa__HyP_GhXvFg1NKyvxU9GRpEo3T-yzbxcEdDFqQNTd-KwZcs:",
+            "maxAge": 31536000,
+            "domain": "www.headphonezone.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:19.348Z",
+            "lastAccessed": "2026-12-24T19:07:19.348Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc1uKAAEA-Mu7bztXOn-4EWLwbGioHhtybfFu0MvO9wjUUgz2kK_m1agQHwrpIG8jHmGXvMKu7Gi21-3kVkGd0Vo:",
+            "maxAge": 31536000,
+            "domain": "www.headphonezone.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:19.348Z",
+            "lastAccessed": "2026-12-24T19:07:19.348Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc1uKAAEANzFduXNTBAmDnTzVGC21BptXVgVcYEBSfof6wLPRxOcfLPW9pXuow-QgCj8nkqELvvq1VZeaSRzbTuU:",
+            "maxAge": 31536000,
+            "domain": "www.headphonezone.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:19.348Z",
+            "lastAccessed": "2026-12-24T19:07:19.348Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:07:19.000Z",
+            "domain": "www.headphonezone.in",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:19.348Z",
+            "lastAccessed": "2026-12-24T19:07:19.348Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_IzD-Kl8XQ4yz8sxAH*cZJw%239c37c724-0dff-401d-9ea9-66b81aa13a90-1798139239",
+            "expires": "2027-12-25T01:07:19.000Z",
+            "domain": "headphonezone.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:19.348Z",
+            "lastAccessed": "2026-12-24T19:07:19.348Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:18.964Z",
+      "createdAt": "2026-12-24T19:07:18.964Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_rH3ZxoO4Jb",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc1_yAAEAxnJ2mURhkZPUSD8asawSxx2fBrFgdVwJsSbGr1K1rY4eZQP8_kI_4oNIG92LJdgo37vPIxV3YQvOvVQ:",
+            "expires": "2027-12-24T19:07:20.684Z",
+            "domain": "headphonezone.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:20.786Z",
+            "lastAccessed": "2026-12-24T19:07:21.170Z"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc2DFAAEAawlI2kMpowm7FXsrtnxR8YSOq4FVDP_C1gvSgBH0Ma1yGsXbl-fVl7VN7ONS7taseTOHksqhXkHWvZs:",
+            "expires": "2027-12-24T19:07:20.685Z",
+            "domain": "headphonezone.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:20.786Z",
+            "lastAccessed": "2026-12-24T19:07:21.170Z"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc2DFAAEAYqxzGS71yIjhCQHW7kGhaT_r35rLftgQbwoJ3y4M4dz-Ciyoj6iDeWPuK5ZCFlJ760PVFrC0d6Yuc8A:",
+            "expires": "2027-12-24T19:07:20.685Z",
+            "domain": "headphonezone.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:20.786Z",
+            "lastAccessed": "2026-12-24T19:07:21.170Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "android",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:20.031Z",
+      "createdAt": "2026-12-24T19:07:20.031Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}

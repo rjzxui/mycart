@@ -1,0 +1,90 @@
+{
+  "usableSessionsCount": 3,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_9T6I1BypYy",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:30.278Z",
+      "createdAt": "2026-12-24T19:07:30.278Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_axtdG1Rk97",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "safari",
+        "platform": "ios",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:31.353Z",
+      "createdAt": "2026-12-24T19:07:31.353Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 1,
+      "retired": false
+    },
+    {
+      "id": "session_ZKQWTBCLYH",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "safari",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:33.237Z",
+      "createdAt": "2026-12-24T19:07:33.237Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 1,
+      "retired": false
+    }
+  ]
+}

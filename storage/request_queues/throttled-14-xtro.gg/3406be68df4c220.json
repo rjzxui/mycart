@@ -1,0 +1,22 @@
+{
+  "id": "NAaaN9MIgCVNwbT",
+  "url": "https://xtro.gg/products.json?limit=250",
+  "loadedUrl": "https://www.xtro.gg/products.json?limit=250",
+  "uniqueKey": "https://xtro.gg/products.json?limit=250",
+  "method": "GET",
+  "noRetry": false,
+  "retryCount": 1,
+  "errorMessages": [
+    "Error: XTRO listing endpoint did not render JSON.\n    at PlaywrightCrawler.requestHandler (file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21)\n    at async wrap (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@apify/timeout/index.js:78:27)",
+    "Error: XTRO listing endpoint did not render JSON.\n    at PlaywrightCrawler.requestHandler (file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21)\n    at async wrap (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@apify/timeout/index.js:78:27)"
+  ],
+  "headers": {},
+  "userData": {
+    "__crawlee": {
+      "enqueueStrategy": "all",
+      "state": 5
+    }
+  },
+  "handledAt": "2026-12-24T19:08:28.064534+00:00",
+  "orderNo": null
+}

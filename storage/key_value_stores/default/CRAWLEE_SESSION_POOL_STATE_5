@@ -1,0 +1,199 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 1,
+  "sessions": [
+    {
+      "id": "session_eIe24L3YKd",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc3B7AAEARhk6rtXXU4dPuYYzaicp6bMoPJSG7RUIMNfdpI14m1OBqDOMbA2G0ex-hI5CZx0hZY57U9Kx_A6Ga3U:",
+            "maxAge": 31536000,
+            "domain": "keyora.store",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:24.721Z",
+            "lastAccessed": "2026-12-24T19:07:24.721Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc3CFAAEAmXAtJhAbFEPlTTUbiEo0lNac83giPYHV5FXa6TLOo6XHznUAIGtVW6K6HWofnDCmhXMAp0eaKAxOelI:",
+            "maxAge": 31536000,
+            "domain": "keyora.store",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:24.721Z",
+            "lastAccessed": "2026-12-24T19:07:24.721Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc3CFAAEAxawFT5ck_LOQugl9zHmd-TiRZGjrGG4ou6Z79n7--B_oOkb6J0YQl_HTK8n3g8LtPWHeFoU5afDtsdU:",
+            "maxAge": 31536000,
+            "domain": "keyora.store",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:24.721Z",
+            "lastAccessed": "2026-12-24T19:07:24.721Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:07:24.000Z",
+            "domain": "keyora.store",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:24.721Z",
+            "lastAccessed": "2026-12-24T19:07:24.721Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_3DnCdTQ6Q62HO4HR5MRwFw%23bbd81231-7cba-4eee-8429-81c87f704fcf-1798139244",
+            "expires": "2027-12-25T01:07:24.000Z",
+            "domain": "keyora.store",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:24.721Z",
+            "lastAccessed": "2026-12-24T19:07:24.721Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "windows",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:24.544Z",
+      "createdAt": "2026-12-24T19:07:24.544Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_Uanez5dMug",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:25.484Z",
+      "createdAt": "2026-12-24T19:07:25.484Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 3,
+      "retired": true
+    },
+    {
+      "id": "session_LV7P13xPq1",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc3dDAAEA3lX7xYUo4_OE3IeXO4WCsRzQ1qren3GIvhcI-rKfXC5LsafyhQ2zf8vTGOMy96WCqp0oXvUM79jEIk8:",
+            "expires": "2027-12-24T19:07:26.605Z",
+            "domain": "keyora.store",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:26.692Z",
+            "lastAccessed": "2026-12-24T19:07:26.857Z"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc3fpAAEA3fCRFnpJeenHwU_dAYujWKOpoWIUzorveVaPigLtFkoLTFDrer1ZX65We3JKIBeXGIfZHj1DDBqam4k:",
+            "expires": "2027-12-24T19:07:26.605Z",
+            "domain": "keyora.store",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:26.692Z",
+            "lastAccessed": "2026-12-24T19:07:26.857Z"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc3fpAAEAWW1cDhFJIaezBMvzBQV-YG2JMmi4uSg4zLYHQVKu24UOSvo4QWutxqhsMdTMk7OlGFeyD1tL4ylMGOs:",
+            "expires": "2027-12-24T19:07:26.605Z",
+            "domain": "keyora.store",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:26.692Z",
+            "lastAccessed": "2026-12-24T19:07:26.857Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "windows",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:26.074Z",
+      "createdAt": "2026-12-24T19:07:26.074Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}

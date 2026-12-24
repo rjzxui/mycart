@@ -1,0 +1,176 @@
+{
+  "usableSessionsCount": 3,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_0NjIeuRXHP",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "client-session-bind",
+            "value": "3a9e52b4-7584-4b30-a6b8-280cee509318",
+            "domain": "www.xtro.gg",
+            "path": "/",
+            "secure": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:24.576Z",
+            "lastAccessed": "2026-12-24T19:08:24.576Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "server-session-bind",
+            "value": "3a9e52b4-7584-4b30-a6b8-280cee509318",
+            "domain": "www.xtro.gg",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:24.576Z",
+            "lastAccessed": "2026-12-24T19:08:24.576Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "__cf_bm",
+            "value": "OOit1i.ZlXPmULYFaMukJ4P2aJnWBNa2TOqSlZXIPLU-1798139304.4628167-1.0.1.1-AgA.CTfxOiOx37cgGZph9N6mH70kYZ4eZYe_PHmsH1RqyCbOmNCK.a1IlSaMTAYO_5Hcg7BohiJ87Ztdh3HLYAx4IELS2pJIveDRg5NMRFTggTIvZqou70two_AeW7.s",
+            "expires": "2026-12-24T19:38:24.000Z",
+            "domain": "www.xtro.gg",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Partitioned"
+            ],
+            "hostOnly": false,
+            "creation": "2026-12-24T19:08:24.577Z",
+            "lastAccessed": "2026-12-24T19:08:24.577Z",
+            "sameSite": "none"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "windows",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:23.937Z",
+      "createdAt": "2026-12-24T19:08:23.937Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_wXfvtXHABm",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "ssr-caching",
+            "value": "cache#desc=miss#varnish=miss_miss#dc#desc=cloudflare_ireland-phy",
+            "expires": "2026-12-24T19:08:46.903Z",
+            "domain": "www.xtro.gg",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:27.664Z",
+            "lastAccessed": "2026-12-24T19:08:27.699Z"
+          },
+          {
+            "key": "__cf_bm",
+            "value": "e0rUQIMkP1YM3jmFPuejKCLj95Ttooqu0whk8NTz7ZA-1798139306.5381963-1.0.1.1-D1diVrK2.VoY9XWsQuBElXJmwHG9kuYr4ppz7s1Q4JQ5u.4sDMiOe7VpVijlQk1bT8g1UWSpX1fUIpIlGPTdAvm4rXByxF47b6ELS8s0LZc.cIRzDrbWTelhsGZ9dVPz",
+            "expires": "2026-12-24T19:38:26.903Z",
+            "domain": "www.xtro.gg",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:08:27.664Z",
+            "lastAccessed": "2026-12-24T19:08:27.699Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "safari",
+        "platform": "ios",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:25.534Z",
+      "createdAt": "2026-12-24T19:08:25.534Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 1,
+      "retired": false
+    },
+    {
+      "id": "session_oKMso1DUs2",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "__cf_bm",
+            "value": "e0rUQIMkP1YM3jmFPuejKCLj95Ttooqu0whk8NTz7ZA-1798139306.5381963-1.0.1.1-D1diVrK2.VoY9XWsQuBElXJmwHG9kuYr4ppz7s1Q4JQ5u.4sDMiOe7VpVijlQk1bT8g1UWSpX1fUIpIlGPTdAvm4rXByxF47b6ELS8s0LZc.cIRzDrbWTelhsGZ9dVPz",
+            "expires": "2026-12-24T19:38:26.903Z",
+            "domain": "www.xtro.gg",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:08:28.032Z",
+            "lastAccessed": "2026-12-24T19:08:28.063Z"
+          },
+          {
+            "key": "ssr-caching",
+            "value": "cache#desc=miss#varnish=miss_hit#dc#desc=cloudflare",
+            "expires": "2026-12-24T19:08:47.962Z",
+            "domain": "www.xtro.gg",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:28.032Z",
+            "lastAccessed": "2026-12-24T19:08:28.063Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "linux",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:27.723Z",
+      "createdAt": "2026-12-24T19:08:27.723Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 1,
+      "retired": false
+    }
+  ]
+}

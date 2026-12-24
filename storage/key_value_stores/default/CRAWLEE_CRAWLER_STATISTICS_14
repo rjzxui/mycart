@@ -1,0 +1,50 @@
+{
+  "requestsSucceeded": 0,
+  "requestsFailed": 1,
+  "requestsRetries": 1,
+  "requestsFailedPerMinute": 13,
+  "requestsSucceededPerMinute": 0,
+  "requestMinDurationMillis": null,
+  "requestMaxDurationMillis": 0,
+  "requestTotalFailedDurationMillis": 345,
+  "requestTotalSucceededDurationMillis": 0,
+  "crawlerStartedAt": "2026-12-24T19:08:25.526Z",
+  "crawlerFinishedAt": "2026-12-24T19:08:28.076Z",
+  "statsPersistedAt": "2026-12-24T19:08:28.077Z",
+  "crawlerRuntimeMillis": 4354,
+  "crawlerLastStartTimestamp": 1798139303722,
+  "requestRetryHistogram": [
+    0,
+    1
+  ],
+  "statsId": "14",
+  "requestAvgFailedDurationMillis": 345,
+  "requestAvgSucceededDurationMillis": null,
+  "requestTotalDurationMillis": 345,
+  "requestsTotal": 1,
+  "requestsWithStatusCode": {
+    "404": 2
+  },
+  "errors": {
+    "file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21": {
+      "missing error code": {
+        "Error": {
+          "XTRO listing endpoint did not render JSON.": {
+            "count": 1
+          }
+        }
+      }
+    }
+  },
+  "retryErrors": {
+    "file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21": {
+      "missing error code": {
+        "Error": {
+          "XTRO listing endpoint did not render JSON.": {
+            "count": 1
+          }
+        }
+      }
+    }
+  }
+}

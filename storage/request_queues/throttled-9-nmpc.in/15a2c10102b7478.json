@@ -1,0 +1,19 @@
+{
+  "id": "FaLBAQK3R4wTOmA",
+  "url": "https://nmpc.in/products.json?limit=250",
+  "loadedUrl": "https://nmpc.in/products.json?limit=250",
+  "uniqueKey": "https://nmpc.in/products.json?limit=250",
+  "method": "GET",
+  "noRetry": false,
+  "retryCount": 0,
+  "errorMessages": [],
+  "headers": {},
+  "userData": {
+    "__crawlee": {
+      "enqueueStrategy": "all",
+      "state": 3
+    }
+  },
+  "handledAt": "2026-12-24T19:07:55.966507+00:00",
+  "orderNo": null
+}

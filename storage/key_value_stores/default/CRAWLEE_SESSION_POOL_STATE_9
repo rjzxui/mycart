@@ -1,0 +1,187 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_CaOnXyHh9x",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc-NpAAEAbqj1RfXh2TxUlYlCCXoMY4cgS4kcY46MfnEbqMmdiBe4fa32y0OF56zzELEiXR7z53BuWzt6EM_UMOg:",
+            "maxAge": 31536000,
+            "domain": "nmpc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:54.133Z",
+            "lastAccessed": "2026-12-24T19:07:54.133Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc-QJAAEAgMG0c76nZTh62ZnQp4V37LzPUwe912MppDf2egCH4XE3dF7dNg66mBLAT4Cyq1u1TlM-Jd6rYGEXTss:",
+            "maxAge": 31536000,
+            "domain": "www.nmpc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:54.309Z",
+            "lastAccessed": "2026-12-24T19:07:54.309Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc-QVAAEA1gz2SEzYicua89PD7K3KCsPid4jzssIp4AkewlemDOm_lqfwoanQhYk8PzMKqduo1eta6qVFJ5ghrrI:",
+            "maxAge": 31536000,
+            "domain": "www.nmpc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:54.309Z",
+            "lastAccessed": "2026-12-24T19:07:54.309Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc-QVAAEArOZoIElPgUHtztNFkZxXsDI8skzTv7IoXlgMNW2xwHkzj3whwyORuPcvChqLKwv-JzzTQBLjUF1MaoE:",
+            "maxAge": 31536000,
+            "domain": "www.nmpc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:54.309Z",
+            "lastAccessed": "2026-12-24T19:07:54.309Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:07:54.000Z",
+            "domain": "www.nmpc.in",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:54.309Z",
+            "lastAccessed": "2026-12-24T19:07:54.309Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_ityRjMaySqug4oMyFTSNtQ%23d3601685-c32a-4491-91f6-12512ac6804c-1798139274",
+            "expires": "2027-12-25T01:07:54.000Z",
+            "domain": "nmpc.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:54.309Z",
+            "lastAccessed": "2026-12-24T19:07:54.309Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "android",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:53.954Z",
+      "createdAt": "2026-12-24T19:07:53.954Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_ZNsYxf6DIb",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc-iFAAEAtwVCL7g3JPQdtlmd8dJ5Zs6tQWgLHKcb6bY_hfJhAWTU4hcw7-6rwp2Oy67q7Qy0KVHjsd7dgrfoMoE:",
+            "expires": "2027-12-24T19:07:55.542Z",
+            "domain": "nmpc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:55.655Z",
+            "lastAccessed": "2026-12-24T19:07:55.965Z"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc-jsAAEA-_5Sr6qj5GmZ1DW9kOtbIBQ9iEThq1t71mdoOk96P0yslaD8h7mIuPc2IHeFLNbTSL37EqHFqwK9JJE:",
+            "expires": "2027-12-24T19:07:55.542Z",
+            "domain": "nmpc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:55.655Z",
+            "lastAccessed": "2026-12-24T19:07:55.965Z"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc-jsAAEALK9x13jo6AS9wwagZitBj18sC-COiqQcbe0Nb6Nwayit1oxXuGbnO5oHri3XTlgQBEEo-3VR9gDfdiQ:",
+            "expires": "2027-12-24T19:07:55.542Z",
+            "domain": "nmpc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:55.655Z",
+            "lastAccessed": "2026-12-24T19:07:55.965Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "windows",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:54.988Z",
+      "createdAt": "2026-12-24T19:07:54.988Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}

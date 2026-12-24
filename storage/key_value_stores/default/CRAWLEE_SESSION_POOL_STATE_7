@@ -1,0 +1,162 @@
+{
+  "usableSessionsCount": 3,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_n2Ngns3J3K",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:38.107Z",
+      "createdAt": "2026-12-24T19:07:38.107Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_MiBqnNfHMY",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "__emg_vid",
+            "value": "bc71c15d-e850-4725-bffa-3a8be047f1ab",
+            "expires": "2027-12-24T19:07:42.704Z",
+            "domain": "loadout.co.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:44.645Z",
+            "lastAccessed": "2026-12-24T19:07:44.669Z"
+          },
+          {
+            "key": "__emg_sid",
+            "value": "a53d3bd1-7a94-4cf8-b0a4-12f6a53490f9",
+            "expires": "2026-12-24T19:37:42.705Z",
+            "domain": "loadout.co.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:44.646Z",
+            "lastAccessed": "2026-12-24T19:07:44.669Z"
+          },
+          {
+            "key": "ph_phc_DbsPb39SRc8z3EiQ6Dhj6ikv4H4rTKcht9d4sZSesceP_posthog",
+            "value": "%7B%22%24device_id%22%3A%2201a2a973-be75-74bc-bea6-6171836d9f35%22%2C%22distinct_id%22%3A%2201a2a973-be75-74bc-bea6-6171836d9f35%22%2C%22%24user_state%22%3A%22anonymous%22%7D",
+            "expires": "2027-12-24T19:07:44.000Z",
+            "domain": "loadout.co.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:44.646Z",
+            "lastAccessed": "2026-12-24T19:07:44.669Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "linux",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:40.367Z",
+      "createdAt": "2026-12-24T19:07:40.367Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 1,
+      "retired": false
+    },
+    {
+      "id": "session_U5DU7oxf6U",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "__emg_vid",
+            "value": "bc71c15d-e850-4725-bffa-3a8be047f1ab",
+            "expires": "2027-12-24T19:07:42.704Z",
+            "domain": "loadout.co.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:44.824Z",
+            "lastAccessed": "2026-12-24T19:07:44.898Z"
+          },
+          {
+            "key": "__emg_sid",
+            "value": "a53d3bd1-7a94-4cf8-b0a4-12f6a53490f9",
+            "expires": "2026-12-24T19:37:42.705Z",
+            "domain": "loadout.co.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:44.824Z",
+            "lastAccessed": "2026-12-24T19:07:44.898Z"
+          },
+          {
+            "key": "ph_phc_DbsPb39SRc8z3EiQ6Dhj6ikv4H4rTKcht9d4sZSesceP_posthog",
+            "value": "%7B%22%24device_id%22%3A%2201a2a973-be75-74bc-bea6-6171836d9f35%22%2C%22distinct_id%22%3A%2201a2a973-be75-74bc-bea6-6171836d9f35%22%2C%22%24user_state%22%3A%22anonymous%22%7D",
+            "expires": "2027-12-24T19:07:44.000Z",
+            "domain": "loadout.co.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:44.824Z",
+            "lastAccessed": "2026-12-24T19:07:44.898Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "safari",
+        "platform": "ios",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:44.691Z",
+      "createdAt": "2026-12-24T19:07:44.691Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 1,
+      "retired": false
+    }
+  ]
+}

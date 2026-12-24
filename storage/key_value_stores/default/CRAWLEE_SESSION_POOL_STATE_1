@@ -1,0 +1,199 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 1,
+  "sessions": [
+    {
+      "id": "session_O8acJH4eJJ",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpct5uAAEAskAQPPSgRQQtuFj7aZ7dY6fgMHh7LGqfyKxHQD6ECPALCoyp3vlT63-CR2ldNRKrbRcEx8zO5zKiCh8:",
+            "maxAge": 31536000,
+            "domain": "ctrlshiftstore.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:06:47.338Z",
+            "lastAccessed": "2026-12-24T19:06:47.338Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpct56AAEATUlKHOr2GcuLUa2xqOrfHsGgP9J3YPpY8-LHHQIHzNs42-54bUJPIuYwcxn2fmbRzk8aJqi2NVcLxro:",
+            "maxAge": 31536000,
+            "domain": "ctrlshiftstore.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:06:47.338Z",
+            "lastAccessed": "2026-12-24T19:06:47.338Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpct56AAEA9YX31BUXtrN6gGfhqHemlaYPf37MgDYHWB9MMoOnRbHOTSIvQki1f--vI-wc-mUTdbkRzpN5RNDBYjc:",
+            "maxAge": 31536000,
+            "domain": "ctrlshiftstore.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:06:47.338Z",
+            "lastAccessed": "2026-12-24T19:06:47.338Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:06:47.000Z",
+            "domain": "ctrlshiftstore.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:06:47.339Z",
+            "lastAccessed": "2026-12-24T19:06:47.339Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_jw3-CsMiTFqM1sIiMhY30Q%239acbabc2-0236-48cf-b14e-9967b0836368-1798139207",
+            "expires": "2027-12-25T01:06:47.000Z",
+            "domain": "ctrlshiftstore.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:06:47.339Z",
+            "lastAccessed": "2026-12-24T19:06:47.339Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "linux",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:56:47.128Z",
+      "createdAt": "2026-12-24T19:06:47.128Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_hbUuWKvqzT",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:56:47.971Z",
+      "createdAt": "2026-12-24T19:06:47.971Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 3,
+      "retired": true
+    },
+    {
+      "id": "session_CmF0KnYGiF",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpcxXmAAEANLEHj4xFHJcUUAaemxbPGiu8xt84MgHpofON_Kpf1pcm2T8VrRTCrF1RFQrRa9dJKp0tpFwROOz8XWY:",
+            "expires": "2027-12-24T19:07:01.649Z",
+            "domain": "ctrlshiftstore.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:01.898Z",
+            "lastAccessed": "2026-12-24T19:07:02.191Z"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpcxZpAAEAgzdob2Sp9lrrRFDQswHFoUmXek39ETnf9ODdzwRbxBtbMPYLpxOOFvMRPgtiYNySMazj3giSDH-Ja4I:",
+            "expires": "2027-12-24T19:07:01.649Z",
+            "domain": "ctrlshiftstore.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:01.898Z",
+            "lastAccessed": "2026-12-24T19:07:02.191Z"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpcxZpAAEAjdoMdZZeMqVXQqLvuljGbJwY1cZVtUQ-QGND0BcUpwk3cI26GuoVddo7cnFqNATv3TzPWgzqEz_bujM:",
+            "expires": "2027-12-24T19:07:01.649Z",
+            "domain": "ctrlshiftstore.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:01.898Z",
+            "lastAccessed": "2026-12-24T19:07:02.191Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "windows",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:01.034Z",
+      "createdAt": "2026-12-24T19:07:01.034Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}

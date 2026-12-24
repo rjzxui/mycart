@@ -1,0 +1,19 @@
+{
+  "id": "4L6mTzUqaGGr9IE",
+  "url": "https://curiositycaps.in/products.json?limit=250",
+  "loadedUrl": "https://curiositycaps.in/products.json?limit=250",
+  "uniqueKey": "https://curiositycaps.in/products.json?limit=250",
+  "method": "GET",
+  "noRetry": false,
+  "retryCount": 0,
+  "errorMessages": [],
+  "headers": {},
+  "userData": {
+    "__crawlee": {
+      "enqueueStrategy": "all",
+      "state": 3
+    }
+  },
+  "handledAt": "2026-12-24T19:07:08.849463+00:00",
+  "orderNo": null
+}

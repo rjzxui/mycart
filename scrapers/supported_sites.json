@@ -1,0 +1,117 @@
+{
+  "description": "Supported Indian PC peripherals and audio stores.",
+  "sites": [
+    {
+      "name": "AltF4Gear",
+      "site": "altf4gear",
+      "hostname": "altf4gear.com",
+      "baseUrl": "https://altf4gear.com/",
+      "aliases": []
+    },
+    {
+      "name": "ClawGears",
+      "site": "clawgears",
+      "hostname": "clawgears.in",
+      "baseUrl": "https://clawgears.in/",
+      "aliases": []
+    },
+    {
+      "name": "CtrlShiftStore",
+      "site": "ctrlshiftstore",
+      "hostname": "ctrlshiftstore.com",
+      "baseUrl": "https://ctrlshiftstore.com/",
+      "aliases": []
+    },
+    {
+      "name": "Curiosity Caps",
+      "site": "curiositycaps",
+      "hostname": "curiositycaps.in",
+      "baseUrl": "https://curiositycaps.in/",
+      "aliases": []
+    },
+    {
+      "name": "GenesisPC",
+      "site": "genesispc",
+      "hostname": "genesispc.in",
+      "baseUrl": "https://genesispc.in/",
+      "aliases": []
+    },
+    {
+      "name": "Headphone Zone",
+      "site": "headphonezone",
+      "hostname": "headphonezone.in",
+      "baseUrl": "https://headphonezone.in/",
+      "aliases": []
+    },
+    {
+      "name": "Keyora",
+      "site": "keyora",
+      "hostname": "keyora.store",
+      "baseUrl": "https://keyora.store/",
+      "aliases": []
+    },
+    {
+      "name": "Kyoren",
+      "site": "kyoren",
+      "hostname": "kyorengg.com",
+      "baseUrl": "https://kyorengg.com/",
+      "aliases": []
+    },
+    {
+      "name": "Loadout",
+      "site": "loadout",
+      "hostname": "loadout.co.in",
+      "baseUrl": "https://loadout.co.in/",
+      "aliases": []
+    },
+    {
+      "name": "NeoMacro",
+      "site": "neomacro",
+      "hostname": "neomacro.in",
+      "baseUrl": "https://neomacro.in/",
+      "aliases": []
+    },
+    {
+      "name": "NMPC",
+      "site": "nmpc",
+      "hostname": "nmpc.in",
+      "baseUrl": "https://nmpc.in/",
+      "aliases": []
+    },
+    {
+      "name": "RyuGear",
+      "site": "ryugear",
+      "hostname": "ryugear.in",
+      "baseUrl": "https://ryugear.in/",
+      "aliases": []
+    },
+    {
+      "name": "StacksKB",
+      "site": "stackskb",
+      "hostname": "stackskb.com",
+      "baseUrl": "https://stackskb.com/",
+      "aliases": []
+    },
+    {
+      "name": "The Audio Store",
+      "site": "theaudiostore",
+      "hostname": "theaudiostore.in",
+      "baseUrl": "https://theaudiostore.in/",
+      "aliases": []
+    },
+    {
+      "name": "Waimers",
+      "site": "waimers",
+      "hostname": "waimers.in",
+      "baseUrl": "https://waimers.in/",
+      "aliases": []
+    },
+    {
+      "name": "XTRO",
+      "site": "xtro",
+      "hostname": "xtro.gg",
+      "baseUrl": "https://xtro.gg/",
+      "aliases": []
+    }
+  ]
+}

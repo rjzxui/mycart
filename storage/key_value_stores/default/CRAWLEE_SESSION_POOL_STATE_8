@@ -1,0 +1,171 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_gCHmObMh2U",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc8svAAEApCFFws4n4uvNSYqLrtqX_CGQ1Mv1JgPM8fGQRLIp0VSSOnumf3sJEezT_bod_MkMCI_JjrPXlF7ymHA:",
+            "maxAge": 31536000,
+            "domain": "neomacro.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:47.935Z",
+            "lastAccessed": "2026-12-24T19:07:47.935Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc8s3AAEAJOyn-kzj5KI5FMFKPklBt72_nl4B1j1iFCd0B5CobH5_lky13RtxIubWm9FYxS9S_0DOqp9ZGeLcocU:",
+            "maxAge": 31536000,
+            "domain": "neomacro.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:47.935Z",
+            "lastAccessed": "2026-12-24T19:07:47.935Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc8s3AAEAOyd60Ns-IL-IIOitMItWvsHYidqPQDIabASnH0wW0vmJZW2yPiT4H4iXGZ8kD2q95MRI4qqqF_reaS0:",
+            "maxAge": 31536000,
+            "domain": "neomacro.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:47.935Z",
+            "lastAccessed": "2026-12-24T19:07:47.935Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:07:47.000Z",
+            "domain": "neomacro.in",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:47.935Z",
+            "lastAccessed": "2026-12-24T19:07:47.935Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_jBf6eY-2SHyN6qudv2m3cw%2373889f97-e462-4926-be42-bf72a6d30bcf-1798139267",
+            "expires": "2027-12-25T01:07:47.000Z",
+            "domain": "neomacro.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:47.935Z",
+            "lastAccessed": "2026-12-24T19:07:47.935Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:47.763Z",
+      "createdAt": "2026-12-24T19:07:47.763Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_IOQLNlkO2r",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc8-qAAEA68hFj4lOmlkUIDHu1gzigHTux6RJVpF---hOqr4uW1DhWxbDA0UCF9W-C5TFKdrg8XkPYlcsrcwlrc4:",
+            "expires": "2027-12-24T19:07:49.554Z",
+            "domain": "neomacro.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:49.666Z",
+            "lastAccessed": "2026-12-24T19:07:49.886Z"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc9GLAAEAcvbdFBliBmgETqKDLHBUG0LIYut94eSHpBcfyx9Tkv94_XQmNQIqtCahP0Let7u4VktRkYjf9pz3ndY:",
+            "expires": "2027-12-24T19:07:49.555Z",
+            "domain": "neomacro.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:49.666Z",
+            "lastAccessed": "2026-12-24T19:07:49.886Z"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc9GLAAEAabS3uVP8vS56ifV9LUxBzXG0ccuXGje3uxNinsDc9-NfhbmbZXmwuUuGxjsJBesjOoGCIVpaKdsgKBo:",
+            "expires": "2027-12-24T19:07:49.555Z",
+            "domain": "neomacro.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:49.666Z",
+            "lastAccessed": "2026-12-24T19:07:49.886Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "linux",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:48.631Z",
+      "createdAt": "2026-12-24T19:07:48.631Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}

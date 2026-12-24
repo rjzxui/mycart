@@ -1,0 +1,22 @@
+{
+  "id": "gJ5VcGdm70IlCtQ",
+  "url": "https://waimers.com/products.json?limit=250",
+  "loadedUrl": "https://www.waimers.in/",
+  "uniqueKey": "https://waimers.com/products.json?limit=250",
+  "method": "GET",
+  "noRetry": false,
+  "retryCount": 1,
+  "errorMessages": [
+    "Error: Waimers listing endpoint did not render JSON.\n    at PlaywrightCrawler.requestHandler (file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21)\n    at async wrap (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@apify/timeout/index.js:78:27)",
+    "Error: Waimers listing endpoint did not render JSON.\n    at PlaywrightCrawler.requestHandler (file:///C:/Users/rizzh/Desktop/MyCart-main/scrapers/worker/adapter.mjs:33:21)\n    at async wrap (file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@apify/timeout/index.js:78:27)"
+  ],
+  "headers": {},
+  "userData": {
+    "__crawlee": {
+      "enqueueStrategy": "all",
+      "state": 5
+    }
+  },
+  "handledAt": "2026-12-24T19:08:20.447400+00:00",
+  "orderNo": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "oI6efDvW21d5GR0",
+  "url": "https://neomacro.in/products.json?limit=250",
+  "loadedUrl": "https://neomacro.in/products.json?limit=250",
+  "uniqueKey": "https://neomacro.in/products.json?limit=250",
+  "method": "GET",
+  "noRetry": false,
+  "retryCount": 0,
+  "errorMessages": [],
+  "headers": {},
+  "userData": {
+    "__crawlee": {
+      "enqueueStrategy": "all",
+      "state": 3
+    }
+  },
+  "handledAt": "2026-12-24T19:07:49.887608+00:00",
+  "orderNo": null
+}

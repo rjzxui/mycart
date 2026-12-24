@@ -1,0 +1,19 @@
+{
+  "id": "SuCSqusNAowfX9A",
+  "url": "https://stackskb.com/wp-json/wc/store/v1/products?per_page=100&page=1",
+  "loadedUrl": "https://stackskb.com/wp-json/wc/store/v1/products?per_page=100&page=1",
+  "uniqueKey": "https://stackskb.com/wp-json/wc/store/v1/products?page=1&per_page=100",
+  "method": "GET",
+  "noRetry": false,
+  "retryCount": 0,
+  "errorMessages": [],
+  "headers": {},
+  "userData": {
+    "__crawlee": {
+      "enqueueStrategy": "all",
+      "state": 3
+    }
+  },
+  "handledAt": "2026-12-24T19:08:06.696262+00:00",
+  "orderNo": null
+}

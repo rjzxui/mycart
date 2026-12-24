@@ -1,0 +1,171 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_jfE2pJjN0g",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpcygeAAEA5uls-miEW2HG9RqDyHMgs5YrTTVRK1fyRbbzkJZiq7_B1MEC9zynNTDiL8IWp_9XE5Mpv4ZtHePZF0k:",
+            "maxAge": 31536000,
+            "domain": "curiositycaps.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:06.203Z",
+            "lastAccessed": "2026-12-24T19:07:06.203Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpcygxAAEAOMRb0nBNm1_nh5_AbPFTG0dD0qfWsK1kAGizKBJ3a7N2SFAbH3tihRkG6n5yN86yTv5jZC8P0inWOt0:",
+            "maxAge": 31536000,
+            "domain": "curiositycaps.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:06.203Z",
+            "lastAccessed": "2026-12-24T19:07:06.203Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpcygxAAEAsgC8AUZmHh3jMB_uvyUUJnL_rEQPWv9epo22u2BXaX5aPKyeWA7qriAXMupPhFe9TXJm9OddxwDVQTg:",
+            "maxAge": 31536000,
+            "domain": "curiositycaps.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:06.203Z",
+            "lastAccessed": "2026-12-24T19:07:06.203Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:07:06.000Z",
+            "domain": "curiositycaps.in",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:06.203Z",
+            "lastAccessed": "2026-12-24T19:07:06.203Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_q7tfgnmJR2m90f316u422g%23d8d04111-c3cd-4626-ae57-222808594b0f-1798139226",
+            "expires": "2027-12-25T01:07:06.000Z",
+            "domain": "curiositycaps.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:06.203Z",
+            "lastAccessed": "2026-12-24T19:07:06.203Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:06.044Z",
+      "createdAt": "2026-12-24T19:07:06.044Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_yTUd5Dopw4",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpcy5WAAEAHq0xmMRizOmOgp24onc5KH4gAfPStYf1hvuycqBxAWY8f-DVtGxahb2W2aBaNmKqicd3NJJG7WlCGHQ:",
+            "expires": "2027-12-24T19:07:08.276Z",
+            "domain": "curiositycaps.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:08.554Z",
+            "lastAccessed": "2026-12-24T19:07:08.848Z"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpczBPAAEAsbFhdHPpB55D4p1kgxMKf03BpcIggmlKOHzIAy6IsA-zrTJzIwPZpyb1ElnmR4NnjX4AJTbzQylqFJE:",
+            "expires": "2027-12-24T19:07:08.276Z",
+            "domain": "curiositycaps.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:08.554Z",
+            "lastAccessed": "2026-12-24T19:07:08.848Z"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpczBPAAEAn039yoazJDS11BALJEzKgMoQwLLbbtJ4w0JSMdupOKAf6UMohD8FDI7M2AAqIXEe0V2dbmZT1jOHZ7A:",
+            "expires": "2027-12-24T19:07:08.276Z",
+            "domain": "curiositycaps.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:08.554Z",
+            "lastAccessed": "2026-12-24T19:07:08.848Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "linux",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:07.195Z",
+      "createdAt": "2026-12-24T19:07:07.195Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}

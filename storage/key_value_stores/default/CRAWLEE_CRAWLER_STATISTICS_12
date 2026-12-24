@@ -1,0 +1,50 @@
+{
+  "requestsSucceeded": 0,
+  "requestsFailed": 1,
+  "requestsRetries": 1,
+  "requestsFailedPerMinute": 27,
+  "requestsSucceededPerMinute": 0,
+  "requestMinDurationMillis": null,
+  "requestMaxDurationMillis": 0,
+  "requestTotalFailedDurationMillis": 457,
+  "requestTotalSucceededDurationMillis": 0,
+  "crawlerStartedAt": "2026-12-24T19:08:10.764Z",
+  "crawlerFinishedAt": "2026-12-24T19:08:11.813Z",
+  "statsPersistedAt": "2026-12-24T19:08:11.813Z",
+  "crawlerRuntimeMillis": 2187,
+  "crawlerLastStartTimestamp": 1798139289626,
+  "requestRetryHistogram": [
+    0,
+    1
+  ],
+  "statsId": "12",
+  "requestAvgFailedDurationMillis": 457,
+  "requestAvgSucceededDurationMillis": null,
+  "requestTotalDurationMillis": 457,
+  "requestsTotal": 1,
+  "requestsWithStatusCode": {
+    "403": 2
+  },
+  "errors": {
+    "file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@crawlee/basic/internals/basic-crawler.js:1477:19": {
+      "missing error code": {
+        "Error": {
+          "Detected a session error, retiring session... ": {
+            "count": 1
+          }
+        }
+      }
+    }
+  },
+  "retryErrors": {
+    "file:///C:/Users/rizzh/Desktop/MyCart-main/node_modules/@crawlee/basic/internals/basic-crawler.js:1477:19": {
+      "missing error code": {
+        "Error": {
+          "Detected a session error, retiring session... ": {
+            "count": 1
+          }
+        }
+      }
+    }
+  }
+}

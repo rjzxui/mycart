@@ -1,0 +1,178 @@
+{
+  "usableSessionsCount": 1,
+  "retiredSessionsCount": 2,
+  "sessions": [
+    {
+      "id": "session_ijx1GnIavt",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpdCEDAAEAb8zSS-RCp04JvgUat5qrLamQRFp755NnUMhsFjS707blJpPYux01UjaW7zK12kDuSdHOmXEUjERiBPA:",
+            "maxAge": 31536000,
+            "domain": "theaudiostore.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:09.898Z",
+            "lastAccessed": "2026-12-24T19:08:09.898Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpdCGaAAEA8MWqAk1dKxCoFP9jrin7PKA9HqVAv8SUSKevzfAUVPhCzMmKOQKmvocU4Bie1waY6TfNVHlNubX3DwY:",
+            "maxAge": 31536000,
+            "domain": "www.theaudiostore.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:10.060Z",
+            "lastAccessed": "2026-12-24T19:08:10.060Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpdCGmAAEACYocdPf2i_cI2j9eG-VpQQRnHhC4jS1AKySDfk_JMhOoqjAWm1-VIOR_VidLM3kOuYZe29A200HzUTI:",
+            "maxAge": 31536000,
+            "domain": "www.theaudiostore.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:10.061Z",
+            "lastAccessed": "2026-12-24T19:08:10.061Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpdCGmAAEAi00is-OTRwlcC6NOo2smUJ8svo9PuSZ6VTvi2x99u7mQY9663dAAySl_ZGYE_d7GaOhgWJTx3kQ1Ojw:",
+            "maxAge": 31536000,
+            "domain": "www.theaudiostore.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:10.061Z",
+            "lastAccessed": "2026-12-24T19:08:10.061Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:08:10.000Z",
+            "domain": "www.theaudiostore.in",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:08:10.061Z",
+            "lastAccessed": "2026-12-24T19:08:10.061Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_u9OetChtT6GonK6xIQNY-w%2334e0ba2b-a6f5-4c50-9d47-c3009f7aa272-1798139289",
+            "expires": "2027-12-25T01:08:10.000Z",
+            "domain": "theaudiostore.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:08:10.061Z",
+            "lastAccessed": "2026-12-24T19:08:10.061Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:09.740Z",
+      "createdAt": "2026-12-24T19:08:09.740Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_lqasr8AGsI",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "edge",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:10.771Z",
+      "createdAt": "2026-12-24T19:08:10.771Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 3,
+      "retired": true
+    },
+    {
+      "id": "session_z1Rfmukldh",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "firefox",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:58:11.349Z",
+      "createdAt": "2026-12-24T19:08:11.349Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 3,
+      "retired": true
+    }
+  ]
+}

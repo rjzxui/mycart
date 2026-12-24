@@ -1,0 +1,55 @@
+{
+  "name": "mycart",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start --port 3027",
+    "scrape:once": "node scrapers/worker/schedule.mjs",
+    "worker:start": "node scrapers/worker/daemon.mjs",
+    "amplify:local:init": "aws amplifygen3 local init --type fullstack",
+    "amplify:local": "aws amplifygen3 local run",
+    "amplify:local:stop": "aws amplifygen3 local stop",
+    "extension:build": "node scripts/build-browser-extension.mjs",
+    "lint": "next lint",
+    "test": "npm run test:scraper && npm run test:theme && npm run test:app && npm run test:extension && npm run lint",
+    "test:scraper": "node --test tests/scraper_adapters.test.mjs",
+    "test:theme": "node --test tests/theme.test.mjs",
+    "test:scraper:live": "node scripts/run-live-scraper-tests.mjs",
+    "report:scraper:live": "node scripts/write-live-timing-report.mjs",
+    "test:app": "node --test tests/app_features.test.mjs",
+    "test:extension": "node --test tests/extension_features.test.mjs"
+  },
+  "dependencies": {
+    "@aws-amplifygen3/db-js": "^1.0.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "crawlee": "^4.0.2",
+    "ioredis": "^5.4.1",
+    "lucide-react": "^0.451.0",
+    "motion": "^11.11.17",
+    "next": "14.2.5",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16",
+    "pg": "^8.23.1",
+    "playwright": "^1.66.1",
+    "react": "^18",
+    "react-dom": "^18",
+    "recharts": "^2.13.0",
+    "sharp": "^0.33.4",
+    "tailwind-merge": "^2.5.3",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.2.5",
+    "postcss": "^8",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "tailwindcss": "^3.4.1"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 1,
+  "sessions": [
+    {
+      "id": "session_PBAjvbVmVU",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc0DHAAEAE-mhE_QpLpqSNWWamtnW2qi349LgERaSB2e6aLqQQFvUH7obComXSN2B0khJ1J6_C_pJhnhU4RpW3Lg:",
+            "maxAge": 31536000,
+            "domain": "genesispc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:12.500Z",
+            "lastAccessed": "2026-12-24T19:07:12.500Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc0GgAAEACaxgHFzXGjO7Ja3MQCO94GEBq_wq_W76PWaqthRhQI1xrLjihbSA97r52ncG5gOhCqIdzIatuLg3pwc:",
+            "maxAge": 31536000,
+            "domain": "www.genesispc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:12.724Z",
+            "lastAccessed": "2026-12-24T19:07:12.724Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc0GnAAEAe7RmdSWJ92Vgq1ueLpaupUkR3fF2maOrdvD5VOVOXvvOJdIWG-7sHPL15L2OJCRoQyW0nlK5g9aTrJs:",
+            "maxAge": 31536000,
+            "domain": "www.genesispc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:12.724Z",
+            "lastAccessed": "2026-12-24T19:07:12.724Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc0GnAAEAwMPEF_Pw63u16s7530KjBnfb2xY8_kzx2g3xyGVft4OmpUKyGBSGVRbqcqe4u5EmKazFu-0oHuyroYQ:",
+            "maxAge": 31536000,
+            "domain": "www.genesispc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "extensions": [
+              "Priority=High"
+            ],
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:12.724Z",
+            "lastAccessed": "2026-12-24T19:07:12.724Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-12-24T19:07:12.000Z",
+            "domain": "www.genesispc.in",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:12.724Z",
+            "lastAccessed": "2026-12-24T19:07:12.724Z",
+            "sameSite": "lax"
+          },
+          {
+            "key": "_shopify_cmp",
+            "value": "3.AMPS_INMH_f_f_IEap4MR3RmegdZdYdjHpYA%23c94e2d81-9390-4d5c-9b84-b8b7d1af7ca8-1798139232",
+            "expires": "2027-12-25T01:07:12.000Z",
+            "domain": "genesispc.in",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-12-24T19:07:12.724Z",
+            "lastAccessed": "2026-12-24T19:07:12.724Z",
+            "sameSite": "lax"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:12.332Z",
+      "createdAt": "2026-12-24T19:07:12.332Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    },
+    {
+      "id": "session_0WtWmFdfFh",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "chrome",
+        "platform": "macos",
+        "device": "desktop"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:13.441Z",
+      "createdAt": "2026-12-24T19:07:13.441Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 3,
+      "retired": true
+    },
+    {
+      "id": "session_FFubugjlMU",
+      "cookieJar": {
+        "version": "tough-cookie@6.1.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "allowSecureOnLocal": true,
+        "enforceSecureOriginOnStorage": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_shopify_essential",
+            "value": ":AaKpc0gqAAEAisxOgF7FCERzPVrroJVnJt2gm-AyCcKGnQMk226kGXOnIJMKhdWkindNkIobqnvLuK2O4SK5CQjUigg:",
+            "expires": "2027-12-24T19:07:14.542Z",
+            "domain": "genesispc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:14.759Z",
+            "lastAccessed": "2026-12-24T19:07:15.410Z"
+          },
+          {
+            "key": "_shopify_analytics",
+            "value": ":AaKpc0jEAAEAmOwbccac-wnVp9AqG0DKFGQb_sEtmmxabQgFLMEdS0hEYJ6vaJZh4eqJW8K57Kk08_qe8XXsgBvyYBE:",
+            "expires": "2027-12-24T19:07:14.542Z",
+            "domain": "genesispc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:14.759Z",
+            "lastAccessed": "2026-12-24T19:07:15.410Z"
+          },
+          {
+            "key": "_shopify_marketing",
+            "value": ":AaKpc0jEAAEAdAHaAd-cJe40_Vjz2aZfp2VSlnB7cyKHxE-n6AqyG5HJZUmZSA-v-hOVUvaGlnok0o14ZB62ZUOON60:",
+            "expires": "2027-12-24T19:07:14.542Z",
+            "domain": "genesispc.in",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-12-24T19:07:14.759Z",
+            "lastAccessed": "2026-12-24T19:07:15.410Z"
+          }
+        ]
+      },
+      "userData": {},
+      "fingerprint": {
+        "browser": "safari",
+        "platform": "ios",
+        "device": "mobile"
+      },
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-12-24T19:57:13.993Z",
+      "createdAt": "2026-12-24T19:07:13.993Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0,
+      "retired": false
+    }
+  ]
+}
