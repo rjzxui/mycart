@@ -24,6 +24,7 @@ jobs:
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
       PGPOOL_MAX: "2"
       PGSSL: verify
+      SUPABASE_CA_CERT: ${{ secrets.SUPABASE_CA_CERT }}
 
     steps:
       - name: Checkout repository
